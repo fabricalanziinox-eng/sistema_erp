@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Sistema Sirius</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+  <div class="sidebar">
+    <h2 class="logo">Sirius</h2>
+    <button onclick="mostrar('dashboard')">Dashboard</button>
+    <button onclick="mostrar('pedido')">Novo Pedido</button>
+  </div>
+
+  <div class="main">
+
+    <!-- DASHBOARD -->
+    <div id="dashboard">
+      <h1>Dashboard</h1>
+      <div class="cards">
+        <div class="card">Pedidos Hoje</div>
+        <div class="card">Em Produção</div>
+      </div>
+    </div>
+
+    <!-- PEDIDO -->
+    <div id="pedido" style="display:none;">
+      <h1>Novo Pedido</h1>
+
+      <select id="linha" onchange="carregarOpcoes()"></select>
+
+      <div id="campos"></div>
+
+      <button onclick="enviar()">Salvar Pedido</button>
+    </div>
+
+  </div>
+</div>
+
+<script src="catalogo.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
